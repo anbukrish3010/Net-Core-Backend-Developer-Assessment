@@ -20,24 +20,22 @@ TECHNOLOGIES USED
 - Dependency Injection
 - Async/Await
 
-PROJECT STRUCTURE
------------------
-Controllers
-Commands
-Services
-Repositories
-Models
-DTOs
-Data
-Mapping
-TokenService
-SQL
-
 DATABASE SETUP
 --------------
-1. Update the connection string in appsettings.json.
+1. Install the required NuGet packages.
 
-2. Run migrations:
+Using Package Manager Console:
+
+Install-Package Microsoft.EntityFrameworkCore
+Install-Package Microsoft.EntityFrameworkCore.SqlServer
+Install-Package Microsoft.EntityFrameworkCore.Tools
+Install-Package AutoMapper
+Install-Package Microsoft.Extensions.Logging.Log4Net.AspNetCore
+Install-Package Microsoft.AspNetCore.Authentication.JwtBearer
+
+2. Update the connection string in appsettings.json.
+
+3. Run migrations:
 
 Add-Migration InitialCreate
 
@@ -45,7 +43,7 @@ Update-Database
 
 This will create the database, tables and seed data.
 
-3. Execute the following SQL scripts:
+4. Execute the following SQL scripts:
 
 USP_GetBooksByPublisher.sql
 
