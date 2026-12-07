@@ -26,12 +26,12 @@ DATABASE SETUP
 
 Using Package Manager Console:
 
-Install-Package Microsoft.EntityFrameworkCore
-Install-Package Microsoft.EntityFrameworkCore.SqlServer
-Install-Package Microsoft.EntityFrameworkCore.Tools
-Install-Package AutoMapper
-Install-Package Microsoft.Extensions.Logging.Log4Net.AspNetCore
-Install-Package Microsoft.AspNetCore.Authentication.JwtBearer
+1.Install-Package Microsoft.EntityFrameworkCore
+2.Install-Package Microsoft.EntityFrameworkCore.SqlServer
+3.Install-Package Microsoft.EntityFrameworkCore.Tools
+4.Install-Package AutoMapper
+5.Install-Package Microsoft.Extensions.Logging.Log4Net.AspNetCore
+6.Install-Package Microsoft.AspNetCore.Authentication.JwtBearer
 
 2. Update the connection string in appsettings.json.
 
