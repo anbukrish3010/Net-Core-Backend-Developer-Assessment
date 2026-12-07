@@ -1,0 +1,64 @@
+# Build Results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# EF Core local database
+*.mdf
+*.ldf
+
+# SQL Server LocalDB
+*.dbmdl
+
+# NuGet
+packages/
+*.nupkg
+
+# Publish
+publish/
+
+# IIS Express
+iisexpress/
+
+# App settings (contains secrets)
+appsettings.Development.json
+
+# JWT secrets if stored separately
+secrets.json
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+
+# Test Results
+TestResults/
+
+# Coverage
+coverage/
+*.coverage
+
+# Generated files
+GeneratedFiles/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
