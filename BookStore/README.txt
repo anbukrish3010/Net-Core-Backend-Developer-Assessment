@@ -32,7 +32,6 @@ Data
 Mapping
 TokenService
 SQL
-Migrations
 
 DATABASE SETUP
 --------------
