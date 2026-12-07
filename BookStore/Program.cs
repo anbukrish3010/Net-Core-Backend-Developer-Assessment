@@ -43,6 +43,8 @@ builder.Logging.ClearProviders();
 builder.Logging.AddConsole();
 builder.Logging.AddLog4Net("log4net.config");
 
+
+// Jwt Authentication
 builder.Services.AddScoped<ITokenService, TokenService>();
 
 builder.Services.AddAuthentication(
